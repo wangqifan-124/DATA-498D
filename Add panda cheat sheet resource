@@ -1,0 +1,10 @@
+Title: Pandas Cheat sheet
+Contributor: Qifan Wang
+Date:2026/1/22
+
+URL：https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf
+
+The PDF categorizes the corresponding code in detail based on different Python applications, 
+facilitating our search for how to use functions within the Pandas library
+
+Print in "import pandas as pd" to use it
